@@ -1,0 +1,55 @@
+/*
+Theme Name: Orge Theme
+Theme URI: https://example.com/orge-theme
+Author: Orges Reçica
+Author URI: https://example.com
+Description: Production-ready, responsive and accessible WordPress theme generated for drag-and-drop installation. Includes demo content and images.
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: orge-theme
+Tags: custom-logo, custom-menu, featured-images, accessibility, responsive
+*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+:root{
+  --accent: #0066cc;
+  --accent-2: #ff6b6b;
+  --bg: #ffffff;
+  --text: #222222;
+  --muted: #6b7280;
+  --max-width: 1200px;
+}
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;}
+a{color:var(--accent);text-decoration:none}
+header.site-header{background:#fff;border-bottom:1px solid #eee;padding:16px 8px;position:sticky;top:0;z-index:30}
+.container{max-width:var(--max-width);margin:0 auto;padding:0 16px}
+.site-branding{display:flex;align-items:center;gap:12px}
+.site-logo img{height:48px;width:auto}
+nav.site-nav{margin-left:auto}
+.site-nav ul{list-style:none;display:flex;gap:12px;padding:0;margin:0;align-items:center}
+.hero{display:flex;align-items:center;min-height:420px;padding:48px 0;color:#fff;background-size:cover;background-position:center;position:relative}
+.hero .overlay{position:absolute;inset:0;background:linear-gradient(180deg, rgba(0,0,0,0.35), rgba(0,0,0,0.5))}
+.hero .hero-content{position:relative;z-index:2;max-width:720px}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#fff;border-radius:8px;padding:18px;box-shadow:0 6px 18px rgba(10,10,10,0.05)}
+footer.site-footer{background:#111;color:#fff;padding:36px 0;margin-top:36px}
+.widget-area{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+
+
+@media (max-width:800px){
+  .site-nav ul{display:none}
+  .mobile-toggle{display:block}
+}
+.mobile-toggle{display:none;background:none;border:0;font-size:20px}
+
+
+.skip-link{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+.skip-link:focus{left:8px;top:8px;width:auto;height:auto;}
+
+
+.service-icon{font-size:28px}
+.cta-button{display:inline-block;padding:12px 18px;border-radius:6px;background:var(--accent);color:#fff}
+.small-muted{color:var(--muted);font-size:0.95rem}

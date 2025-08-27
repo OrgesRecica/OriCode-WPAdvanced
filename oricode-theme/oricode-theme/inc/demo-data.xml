@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- WXR simple demo -->
+<rss version="2.0"
+    xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+    xmlns:content="http://purl.org/rss/1.0/modules/content/"
+    xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+  <title>Orge Theme Demo</title>
+  <link>http://example.org</link>
+  <description>Demo content for Orge Theme</description>
+  <wp:wxr_version>1.2</wp:wxr_version>
+
+  <item>
+    <title>Home</title>
+    <link>http://example.org/</link>
+    <pubDate>Mon, 01 Jan 2024 12:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">http://example.org/?page_id=2</guid>
+    <description></description>
+    <content:encoded><![CDATA[Welcome to the demo site.]]></content:encoded>
+    <wp:post_type>page</wp:post_type>
+    <wp:status>publish</wp:status>
+  </item>
+
+  <item>
+    <title>Contact</title>
+    <link>http://example.org/contact</link>
+    <pubDate>Mon, 01 Jan 2024 12:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">http://example.org/?page_id=3</guid>
+    <description></description>
+    <content:encoded><![CDATA[Use the contact page to reach us.]]></content:encoded>
+    <wp:post_type>page</wp:post_type>
+    <wp:status>publish</wp:status>
+  </item>
+
+  <item>
+    <title>Sample Portfolio</title>
+    <link>http://example.org/sample-portfolio</link>
+    <pubDate>Mon, 01 Jan 2024 12:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">http://example.org/?post_type=portfolio&p=10</guid>
+    <description></description>
+    <content:encoded><![CDATA[Demo portfolio item.]]></content:encoded>
+    <wp:post_type>portfolio</wp:post_type>
+    <wp:status>publish</wp:status>
+  </item>
+
+</channel>
+</rss>

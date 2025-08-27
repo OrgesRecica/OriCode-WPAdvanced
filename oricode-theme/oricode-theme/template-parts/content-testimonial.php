@@ -1,0 +1,1 @@
+<?php // testimonial partial - customize as needed ?>
